@@ -1,0 +1,50 @@
+{
+  "player_male": {
+    "uid": "7602fa869bd5474495b86ad0081eb8fc",
+    "downloadedAt": "2026-12-29T03:15:27.551Z"
+  },
+  "player_female": {
+    "uid": "78e999ff90a1461db9558fd31d66c91d",
+    "downloadedAt": "2026-12-29T03:15:35.625Z"
+  },
+  "police": {
+    "uid": "b0f4dddf17bf41f6be43feaa9fde1a78",
+    "downloadedAt": "2026-12-29T03:13:51.621Z"
+  },
+  "npc_1": {
+    "uid": "5b5c2603d68b4c829ec84bff12fd224a",
+    "downloadedAt": "2026-12-29T03:11:23.379Z"
+  },
+  "npc_2": {
+    "uid": "8ae231b61fc34827be30e2a1edc5b811",
+    "downloadedAt": "2026-12-29T03:14:01.027Z"
+  },
+  "npc_3": {
+    "uid": "41dd5a856d454c8aa5834541971cb87e",
+    "downloadedAt": "2026-12-29T03:11:36.497Z"
+  },
+  "car_civilian_1": {
+    "uid": "500adb9c72c84be18e3e13410ad80da0",
+    "downloadedAt": "2026-12-29T03:14:06.353Z"
+  },
+  "car_civilian_2": {
+    "uid": "55ec976f0cb347fcb7cba7912f77d907",
+    "downloadedAt": "2026-12-29T03:11:45.686Z"
+  },
+  "car_police": {
+    "uid": "efc81d49cccb430b92ff5b9b9807174d",
+    "downloadedAt": "2026-12-29T03:37:58.152Z"
+  },
+  "car_truck": {
+    "uid": "f128ef8af8d84e64b9cc77f53c1b33b6",
+    "downloadedAt": "2026-12-29T03:40:59.254Z"
+  },
+  "car_ambulance": {
+    "uid": "8785bdc40ea64f19907bcefe86aabb11",
+    "downloadedAt": "2026-12-29T03:38:11.891Z"
+  },
+  "helicopter": {
+    "uid": "c1573797c2b94712b9c5dc70418d0015",
+    "downloadedAt": "2026-12-29T03:38:18.330Z"
+  }
+}

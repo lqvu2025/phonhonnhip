@@ -1,0 +1,66 @@
+{
+  "name": "pho-nhon-nhip",
+  "private": true,
+  "version": "1.2.0",
+  "description": "Phố Nhộn Nhịp - Mini 3D Sandbox kiểu Vice City vui nhộn, thân thiện với trẻ em",
+  "author": "Pho Nhon Nhip Studio",
+  "type": "module",
+  "main": "electron/main.cjs",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "fetch-assets": "node --use-system-ca scripts/fetch-sketchfab.mjs",
+    "fetch-assets:force": "node --use-system-ca scripts/fetch-sketchfab.mjs --force",
+    "fetch-assets:research": "node --use-system-ca scripts/fetch-sketchfab.mjs --research",
+    "electron:start": "npm run build && electron .",
+    "build:exe": "npm run build && electron-builder --win",
+    "test:e2e": "node tests/e2e/play.mjs",
+    "test:perf": "node tests/e2e/perf.mjs",
+    "test:police": "node tests/e2e/police.mjs"
+  },
+  "devDependencies": {
+    "@types/three": "^0.170.0",
+    "electron": "35.7.5",
+    "electron-builder": "^25.1.8",
+    "puppeteer-core": "^26.3.0",
+    "three": "^0.170.0",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  },
+  "build": {
+    "appId": "com.phonhonnhin.sandbox3d",
+    "productName": "PhoNhonNhip",
+    "electronDist": "node_modules/electron/dist",
+    "directories": {
+      "output": "release"
+    },
+    "files": [
+      "dist/**/*",
+      "!dist/assets/models/.download-state.json",
+      "electron/**/*"
+    ],
+    "asar": false,
+    "win": {
+      "target": [
+        {
+          "target": "portable",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "signAndEditExecutable": false,
+      "icon": "build/icon.ico"
+    },
+    "portable": {
+      "artifactName": "PhoNhonNhip-Portable-${version}.exe",
+      "splashImage": "build/splash.bmp"
+    },
+    "electronLanguages": [
+      "vi",
+      "en-US"
+    ]
+  }
+}

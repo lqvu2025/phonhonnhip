@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Environment variables (NEVER commit tokens)
+.env
+.env.local
+.env.*.local
+
+# Build outputs
+dist/
+dist-electron/
+release/
+out/
+
+# Editor / OS
+.DS_Store
+Thumbs.db
+*.log
+npm-debug.log*
+
+# Bản sao lưu cục bộ trước khi sửa
+backup/
+
+# Giấy phép Sketchfab Standard không cho chia sẻ model này dưới dạng file riêng.
+# Tải lại bằng: npm run fetch-assets
+public/assets/models/car_police.glb

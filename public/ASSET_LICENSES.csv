@@ -1,0 +1,13 @@
+﻿File,Name,Author,License,Source,Changes
+player_male.glb,Microsoft Rocketbox Male_Adult_05 (angler_m),Microsoft Corporation (Rocketbox) + Quaternius (UAL1),MIT + CC0,https://github.com/microsoft/Microsoft-Rocketbox,Resized and merged meshes at load time
+player_female.glb,Microsoft Rocketbox Female_Adult_04 (angler_f),Microsoft Corporation (Rocketbox) + Quaternius (UAL1),MIT + CC0,https://github.com/microsoft/Microsoft-Rocketbox,Resized and merged meshes at load time
+police.glb,Microsoft Rocketbox Security_Male_01 (guard),Microsoft Corporation (Rocketbox) + Quaternius (UAL1),MIT + CC0,https://github.com/microsoft/Microsoft-Rocketbox,Resized and merged meshes at load time
+npc_1.glb,Microsoft Rocketbox Business_Male_01 (luatsu),Microsoft Corporation (Rocketbox) + Quaternius (UAL1),MIT + CC0,https://github.com/microsoft/Microsoft-Rocketbox,Resized and merged meshes at load time
+npc_2.glb,Microsoft Rocketbox Female_Adult_05 (thongtho),Microsoft Corporation (Rocketbox) + Quaternius (UAL1),MIT + CC0,https://github.com/microsoft/Microsoft-Rocketbox,Resized and merged meshes at load time
+npc_3.glb,Microsoft Rocketbox Sports_Male_03 (tiendao),Microsoft Corporation (Rocketbox) + Quaternius (UAL1),MIT + CC0,https://github.com/microsoft/Microsoft-Rocketbox,Resized and merged meshes at load time
+car_civilian_1.glb,Renault Megane – Low Poly / Game Ready 3D Model,KidBi-Gaming,CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),https://sketchfab.com/3d-models/none-500adb9c72c84be18e3e13410ad80da0,Resized and merged meshes at load time
+car_civilian_2.glb,Stylized low-poly retro sports car,Serg_Stark...,CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),https://sketchfab.com/3d-models/none-55ec976f0cb347fcb7cba7912f77d907,Resized and merged meshes at load time
+car_police.glb,2016 Ford Police Interceptor Sedan,ActsOfDoge,Sketchfab Free Standard,https://sketchfab.com/3d-models/none-efc81d49cccb430b92ff5b9b9807174d,Resized and merged meshes at load time
+car_truck.glb,Isuzu_forward fukutsu truck,wolfoo motors,CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),https://sketchfab.com/3d-models/none-f128ef8af8d84e64b9cc77f53c1b33b6,Resized and merged meshes at load time
+car_ambulance.glb,Japanese Ambulance Van,Pavel Gorbachev,CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),https://sketchfab.com/3d-models/none-8785bdc40ea64f19907bcefe86aabb11,Resized and merged meshes at load time
+helicopter.glb,Rescue Helicopter,spring.razer,CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/),https://sketchfab.com/3d-models/none-c1573797c2b94712b9c5dc70418d0015,Resized and merged meshes at load time
